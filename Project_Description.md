@@ -2,13 +2,16 @@
 
 ### About Project
 세종대학교 2019년 1학기 오픈소스SW개론 Term Project
-
+  
+  
 ### Source
 https://github.com/juancjara/2048-terminal/blob/master/game.c
-
+  
+  
 ### 프로젝트의 목표
 2048 game을 git을 통해 협업하며 수정하는 과정을 통해 git과 github의 사용 방법을 배운다.
-
+  
+  
 ### 프로젝트의 범위
 1. 주석 추가 및 한글 번역
 : 기존 오픈소스에 있던 영어 주석들을 우리나라 개발자들이 쉽게 접근할 수 있도록 한글로 번역을 하고, 추가적으로 쉽게 이해할 수 있도록 주석을 추가한다.
